@@ -1,0 +1,18 @@
+package org.example;
+
+import org.example.engine.GameEngine;
+import org.example.engine.GameState;
+import org.example.loader.GameLoader;
+
+public class    Main {
+    public static void main(String[] args) {
+        GameState state = GameLoader.loadGame("game.json");
+
+        if (state != null) {
+            GameEngine engine = new GameEngine(state);
+            engine.start();
+        } else {
+            System.out.println("Failed to load game.");
+        }
+    }
+}

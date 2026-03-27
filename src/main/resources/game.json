@@ -1,0 +1,41 @@
+{
+  "playerStartRoom": "room1",
+  "rooms": [
+    {
+      "id": "room1",
+      "description": "You are in a dark room.",
+      "exits": {
+        "north": "room2"
+      },
+      "items": ["key"]
+    },
+    {
+      "id": "room2",
+      "description": "You are in a hallway.",
+      "exits": {
+        "south": "room1",
+        "north": "room3"
+      },
+      "items": ["sword"]
+    },
+    {
+      "id": "room3",
+      "description": "You are on the outside of a castle.",
+      "exits": {
+        "south": "room2"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "key",
+      "name": "key",
+      "description": "A rusty key."
+    },
+    {
+      "id": "sword",
+      "name": "sword",
+      "description": "A lost soldier's sword"
+    }
+  ]
+}
