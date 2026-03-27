@@ -14,5 +14,8 @@ public class    Main {
         } else {
             System.out.println("Failed to load game.");
         }
+
+        //commit a change
+        System.out.println("Lets see if the commit works");
     }
 }
