@@ -1,9 +1,6 @@
 package org.example.engine;
 
-import org.example.command.Command;
-import org.example.command.GoCommand;
-import org.example.command.LookCommand;
-import org.example.command.TakeCommand;
+import org.example.command.*;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -19,7 +16,20 @@ public class GameEngine {
 
         commands.put("look", new LookCommand());
         commands.put("go", new GoCommand());
+        commands.put("goto", new GoCommand());
         commands.put("take", new TakeCommand());
+
+        commands.put("inventory", new InventoryCommand());
+        commands.put("inv", new InventoryCommand());
+        commands.put("i", new InventoryCommand());
+
+        commands.put("unlock", new UnlockCommand());
+
+        // Εντολή Βοήθειας
+
+        commands.put("help", new HelpCommand());
+        commands.put("commands", new HelpCommand());
+        commands.put("?", new HelpCommand());
     }
 
     public void start() {

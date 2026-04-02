@@ -7,11 +7,13 @@ public class Room {
 
     private String id;
     private String description;
-    private Map<String, String> exits;
+
+    // Η σωστή, αναβαθμισμένη μορφή των εξόδων!
+    private Map<String, Exit> exits;
     private List<String> items;
 
     public Room() {
-        //(χρειάζεται για Jackson)
+        // (χρειάζεται για Jackson)
     }
 
     public String getId() {
@@ -22,7 +24,7 @@ public class Room {
         return description;
     }
 
-    public Map<String, String> getExits() {
+    public Map<String, Exit> getExits() {
         return exits;
     }
 
